@@ -1,0 +1,21 @@
+<div class="task-details-page">
+    @if (task(); as t) {
+    <button type="button" class="link-btn" (click)="goBack()">← Back to tasks</button>
+
+    <div class="task-details-page__header">
+        <h1>{{ t.title }}</h1>
+        <span class="status" [class]="'status--' + t.status.toLowerCase().replace(' ', '-')">{{ t.status }}</span>
+    </div>
+
+    <p class="deadline">Deadline: {{ t.deadline }}</p>
+
+    <div class="description" [innerHTML]="t.description"></div>
+    <app-comments-section [taskId]="t.id" />
+    <a class="btn" [routerLink]="['/tasks', t.id, 'edit']">Edit Task</a>
+    } @else if (notFound()) {
+    <p>Task not found.</p>
+    <button type="button" class="link-btn" (click)="goBack()">← Back to tasks</button>
+    } @else {
+    <p>Loading...</p>
+    }
+</div>
