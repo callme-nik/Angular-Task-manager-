@@ -1,0 +1,75 @@
+.comment {
+    list-style: none;
+    margin: 0 0 0.75rem;
+
+    &__body {
+        background: #f6f7f9;
+        border-radius: 8px;
+        padding: 0.6rem 0.85rem;
+    }
+
+    &__meta {
+        display: flex;
+        gap: 0.5rem;
+        font-size: 0.8rem;
+        color: #666;
+        margin-bottom: 0.15rem;
+    }
+
+    &__author {
+        font-weight: 600;
+        color: #222;
+    }
+
+    &__text {
+        margin: 0.15rem 0 0.35rem;
+        white-space: pre-wrap;
+    }
+
+    &__reply-form {
+        margin: 0.5rem 0 0.5rem 0.25rem;
+        display: flex;
+        flex-direction: column;
+        gap: 0.4rem;
+
+        textarea {
+            resize: vertical;
+            font-family: inherit;
+            padding: 0.4rem;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+        }
+    }
+
+    &__replies {
+        list-style: none;
+        margin: 0.5rem 0 0;
+        padding-left: 1.25rem;
+        border-left: 2px solid #e2e4e8;
+    }
+}
+
+.link-btn {
+    background: none;
+    border: none;
+    color: #3f5efb;
+    cursor: pointer;
+    font-size: 0.8rem;
+    padding: 0;
+}
+
+.btn {
+    cursor: pointer;
+    border: none;
+    border-radius: 6px;
+    padding: 0.5rem 1rem;
+    background: #3f5efb;
+    color: #fff;
+    font-size: 0.9rem;
+
+    &--small {
+        align-self: flex-start;
+        padding: 0.3rem 0.8rem;
+        font-size: 0.8rem;
+    }
+}

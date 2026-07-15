@@ -1,0 +1,21 @@
+<section class="comments">
+    <h3>Comments ({{ comments().length }})</h3>
+
+    <div class="comments__new-form">
+        <input type="text" placeholder="Your name (optional)" [ngModel]="newAuthor()"
+            (ngModelChange)="newAuthor.set($event)" />
+        <textarea rows="3" placeholder="Add a comment..." [ngModel]="newText()"
+            (ngModelChange)="newText.set($event)"></textarea>
+        <button type="button" class="btn" (click)="addComment()">Post comment</button>
+    </div>
+
+    @if (comments().length === 0) {
+    <p class="comments__empty">No comments yet. Be the first to comment.</p>
+    } @else {
+    <ul class="comments__list">
+        @for (comment of comments(); track comment.id) {
+        <app-comment-item [comment]="comment" (reply)="onReply($event)" />
+        }
+    </ul>
+    }
+</section>

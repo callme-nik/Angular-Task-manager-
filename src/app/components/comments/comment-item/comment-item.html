@@ -1,0 +1,28 @@
+<li class="comment">
+    <div class="comment__body">
+        <div class="comment__meta">
+            <span class="comment__author">{{ comment.author }}</span>
+            <span class="comment__date">{{ comment.createdAt | date: 'short' }}</span>
+        </div>
+        <p class="comment__text">{{ comment.text }}</p>
+        <button type="button" class="link-btn" (click)="toggleReply()">
+            {{ replyOpen() ? 'Cancel' : 'Reply' }}
+        </button>
+    </div>
+
+    @if (replyOpen()) {
+    <div class="comment__reply-form">
+        <textarea [ngModel]="replyText()" (ngModelChange)="replyText.set($event)" placeholder="Write a reply..."
+            rows="2"></textarea>
+        <button type="button" class="btn btn--small" (click)="submitReply()">Post reply</button>
+    </div>
+    }
+
+    @if (comment.replies.length) {
+    <ul class="comment__replies">
+        @for (child of comment.replies; track child.id) {
+        <app-comment-item [comment]="child" (reply)="onNestedReply($event)" />
+        }
+    </ul>
+    }
+</li>
