@@ -1,0 +1,39 @@
+<div class="task-list-page">
+    <div class="task-list-page__header">
+        <h1>Tasks</h1>
+        <a class="btn" routerLink="/tasks/new">+ Add Task</a>
+    </div>
+
+    @if (tasks().length === 0) {
+    <p class="empty">No tasks yet. Click "Add Task" to create one.</p>
+    } @else {
+    <ul class="task-list">
+        @for (task of tasks(); track task.id) {
+        <li class="task-card">
+            <a class="task-card__main" [routerLink]="['/tasks', task.id]">
+                <div class="task-card__title-row">
+                    <h2>{{ task.title }}</h2>
+                    <span [class]="statusClass(task.status)">{{ task.status }}</span>
+                </div>
+                <p class="task-card__preview">{{ preview(task.description) }}</p>
+                <p class="task-card__deadline">Deadline: {{ task.deadline }}</p>
+            </a>
+
+            <div class="task-card__actions">
+                <a class="btn btn--outline" [routerLink]="['/tasks', task.id, 'edit']">Edit</a>
+
+                @if (confirmingDeleteId() === task.id) {
+                <span class="confirm">
+                    Delete?
+                    <button type="button" class="btn btn--danger" (click)="confirmDelete(task.id)">Yes</button>
+                    <button type="button" class="btn btn--outline" (click)="cancelDelete()">No</button>
+                </span>
+                } @else {
+                <button type="button" class="btn btn--outline" (click)="askDelete(task.id)">Delete</button>
+                }
+            </div>
+        </li>
+        }
+    </ul>
+    }
+</div>
