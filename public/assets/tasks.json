@@ -1,0 +1,107 @@
+[
+    {
+        "id": "t1",
+        "title": "Implement user authentication",
+        "description": "<p>Add login functionality with JWT authentication and refresh token support.</p>",
+        "deadline": "2026-07-18",
+        "status": "In Progress"
+    },
+    {
+        "id": "t2",
+        "title": "Fix responsive layout issues",
+        "description": "<p>Resolve UI alignment issues on tablets and mobile devices.</p>",
+        "deadline": "2026-07-19",
+        "status": "Pending"
+    },
+    {
+        "id": "t3",
+        "title": "Review pull request #248",
+        "description": "<p>Review code changes, provide feedback, and approve if all checks pass.</p>",
+        "deadline": "2026-07-16",
+        "status": "Completed"
+    },
+    {
+        "id": "t4",
+        "title": "Optimize dashboard performance",
+        "description": "<p>Reduce initial page load time by optimizing API requests and lazy loading modules.</p>",
+        "deadline": "2026-07-22",
+        "status": "In Progress"
+    },
+    {
+        "id": "t5",
+        "title": "Create user profile page",
+        "description": "<p>Allow users to edit profile details and upload profile pictures.</p>",
+        "deadline": "2026-07-24",
+        "status": "Pending"
+    },
+    {
+        "id": "t6",
+        "title": "Write unit tests",
+        "description": "<p>Increase code coverage for authentication and user management modules.</p>",
+        "deadline": "2026-07-20",
+        "status": "Pending"
+    },
+    {
+        "id": "t7",
+        "title": "Update API documentation",
+        "description": "<p>Document all newly added endpoints and response formats.</p>",
+        "deadline": "2026-07-21",
+        "status": "Completed"
+    },
+    {
+        "id": "t8",
+        "title": "Fix production bug",
+        "description": "<p>Resolve issue where completed tasks are not displayed after page refresh.</p>",
+        "deadline": "2026-07-17",
+        "status": "In Progress"
+    },
+    {
+        "id": "t9",
+        "title": "Implement search functionality",
+        "description": "<p>Add search by title, status, and deadline with instant filtering.</p>",
+        "deadline": "2026-07-25",
+        "status": "Pending"
+    },
+    {
+        "id": "t10",
+        "title": "Database backup",
+        "description": "<p>Create a backup of the production database before the scheduled deployment.</p>",
+        "deadline": "2026-07-18",
+        "status": "Completed"
+    },
+    {
+        "id": "t11",
+        "title": "Configure email notifications",
+        "description": "<p>Send automated emails for task assignments and deadline reminders.</p>",
+        "deadline": "2026-07-27",
+        "status": "In Progress"
+    },
+    {
+        "id": "t12",
+        "title": "Refactor shared components",
+        "description": "<p>Move reusable UI components into a shared library and improve maintainability.</p>",
+        "deadline": "2026-07-29",
+        "status": "Pending"
+    },
+    {
+        "id": "t13",
+        "title": "Sprint planning meeting",
+        "description": "<p>Estimate upcoming stories and assign tasks for Sprint 14.</p>",
+        "deadline": "2026-07-15",
+        "status": "Completed"
+    },
+    {
+        "id": "t14",
+        "title": "Deploy release candidate",
+        "description": "<p>Deploy the latest build to the staging environment and perform smoke testing.</p>",
+        "deadline": "2026-07-23",
+        "status": "Pending"
+    },
+    {
+        "id": "t15",
+        "title": "Implement dark mode",
+        "description": "<p>Add theme switching with user preference persistence.</p>",
+        "deadline": "2026-07-30",
+        "status": "In Progress"
+    }
+]

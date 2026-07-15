@@ -1,0 +1,18 @@
+.app-header {
+    padding: 1rem 1.5rem;
+    background: #1f2430;
+    color: #fff;
+
+    &__brand {
+        color: #fff;
+        text-decoration: none;
+        font-weight: 700;
+        font-size: 1.15rem;
+    }
+}
+
+.app-main {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 1.5rem;
+}
